@@ -1,0 +1,144 @@
+date,credit_amount,debit_amount,narration
+2024-04-02,185,0,NEFT-ABC Traders-Pipe Supply
+2024-04-04,130,0,RTGS-Delhi Construction-Invoice 234
+2024-04-08,0,180,NEFT-Steel India Raw Material
+2024-04-10,145,0,NEFT-UP Infra Projects-Pipe Order
+2024-04-12,0,95,Salary Payment Apr 2024
+2024-04-15,95,0,NEFT-Gujarat Pipes-Subdeal
+2024-04-15,0,95,RTGS-Gujarat Pipes-Return
+2024-04-18,75,0,RTGS-Rajasthan PWD-Tender Supply
+2024-04-22,0,120,NEFT-Tata Steel-Raw Material
+2024-04-25,85,0,NEFT-MP Housing Board-Supply
+2024-04-28,0,75,EMI-HDFC Term Loan
+2024-04-29,55,0,NEFT-Jodhpur Traders-Supply
+2024-05-02,150,0,RTGS-Bihar Infra-Pipe Supply
+2024-05-04,125,0,NEFT-Jaipur Municipal-Water Pipe
+2024-05-08,0,195,NEFT-JSW Steel-Sheet Purchase
+2024-05-10,95,0,NEFT-Haryana PWD-Supply Order
+2024-05-12,0,92,Salary Payment May 2024
+2024-05-15,80,0,NEFT-Local Dealer-Cash Sale
+2024-05-18,110,0,RTGS-NHAI-Highway Project
+2024-05-22,0,60,NEFT-Coal India-Fuel Purchase
+2024-05-25,90,0,NEFT-UP Jal Nigam-Pipe Supply
+2024-05-28,0,75,EMI-HDFC Term Loan
+2024-05-30,85,0,NEFT-Bikaner Projects-Supply
+2024-05-31,65,0,NEFT-Nagaur Steel-Supply
+2024-06-02,140,0,RTGS-Gujarat Water-Supply
+2024-06-04,105,0,NEFT-Rajasthan Housing-Pipe
+2024-06-08,0,175,NEFT-SAIL-Steel Purchase
+2024-06-10,85,0,NEFT-MP PWD-Road Project
+2024-06-12,0,95,Salary Payment Jun 2024
+2024-06-15,88,0,NEFT-Dealer Network-Sale
+2024-06-18,95,0,RTGS-Bihar State-Water Supply
+2024-06-22,0,45,NEFT-Transport-Logistics
+2024-06-25,80,0,NEFT-Chhattisgarh Mining-Pipe
+2024-06-28,0,75,EMI-HDFC Term Loan
+2024-06-29,85,0,NEFT-Udaipur Trading-Supply
+2024-06-30,65,0,NEFT-Jaipur Retail-Sale
+2024-07-02,160,0,RTGS-Delhi Jal Board-Supply
+2024-07-04,115,0,NEFT-Haryana Infra-Pipe Supply
+2024-07-08,0,200,NEFT-Tata Steel-Raw Material
+2024-07-10,70,0,NEFT-UP Housing-Supply
+2024-07-12,0,98,Salary Payment Jul 2024
+2024-07-15,110,0,NEFT-Rajasthan Dealer-Sale
+2024-07-18,90,0,RTGS-NHAI Phase 2-Supply
+2024-07-22,0,70,NEFT-JSW-Sheet Purchase
+2024-07-25,95,0,NEFT-MP Jal Nigam-Water
+2024-07-28,0,75,EMI-HDFC Term Loan
+2024-07-30,105,0,NEFT-Kota Dealers-Pipe Sale
+2024-07-31,70,0,NEFT-Ajmer Trading-Supply
+2024-08-02,155,0,RTGS-Gujarat PWD-Supply
+2024-08-04,110,0,NEFT-Bihar Construction-Pipe
+2024-08-08,0,185,NEFT-SAIL-Metal Purchase
+2024-08-10,65,0,NEFT-Rajasthan Municipal-Order
+2024-08-12,0,96,Salary Payment Aug 2024
+2024-08-15,95,0,NEFT-Local Dealer-Sale
+2024-08-18,130,0,RTGS-Madhya Pradesh-Highway
+2024-08-22,0,55,NEFT-Transport Corp-Freight
+2024-08-25,90,0,NEFT-Jaipur Development-Pipe
+2024-08-28,0,75,EMI-HDFC Term Loan
+2024-08-30,60,0,NEFT-Alwar Enterprises-Sale
+2024-08-31,80,0,NEFT-Bhilwara Steel-Order
+2024-09-02,165,0,RTGS-NHAI Phase 3-Supply
+2024-09-04,120,0,NEFT-UP Infra-Pipe Order
+2024-09-08,0,210,NEFT-Tata Steel-Purchase
+2024-09-10,75,0,NEFT-Haryana Housing-Supply
+2024-09-12,0,100,Salary Payment Sep 2024
+2024-09-15,105,0,NEFT-Dealer Jaipur-Sale
+2024-09-18,100,0,RTGS-Delhi Metro-Pipe Supply
+2024-09-22,0,80,NEFT-JSW Steel-Material
+2024-09-25,95,0,NEFT-Gujarat Jal-Water Pipe
+2024-09-28,0,75,EMI-HDFC Term Loan
+2024-09-29,80,0,NEFT-Ajmer Trading-Supply
+2024-09-30,75,0,NEFT-Jodhpur Infra-Sale
+2024-10-02,170,0,RTGS-Bihar PWD-Road Project
+2024-10-04,130,0,NEFT-MP Construction-Supply
+2024-10-08,0,225,NEFT-SAIL-Metal Purchase
+2024-10-10,85,0,NEFT-Rajasthan Infra-Pipe
+2024-10-12,0,102,Salary Payment Oct 2024
+2024-10-15,100,0,NEFT-Sub Dealer-Cash Sale
+2024-10-18,105,0,RTGS-UP State Highway-Supply
+2024-10-22,0,90,NEFT-Coal-Fuel Purchase
+2024-10-25,90,0,NEFT-Chhattisgarh PWD-Pipe
+2024-10-28,0,75,EMI-HDFC Term Loan
+2024-10-30,75,0,NEFT-Bhilwara Trading-Sale
+2024-10-31,80,0,NEFT-Tonk Pipes-Supply
+2024-11-02,175,0,RTGS-Haryana PWD-Water Supply
+2024-11-04,135,0,NEFT-Delhi Construction-Pipe
+2024-11-08,0,235,NEFT-Tata Steel-Raw Material
+2024-11-10,90,0,NEFT-Gujarat Road-Supply Order
+2024-11-12,0,105,Salary Payment Nov 2024
+2024-11-15,110,0,NEFT-Jaipur Dealer-Sale
+2024-11-18,105,0,RTGS-NHAI Extension-Supply
+2024-11-22,0,95,NEFT-JSW-Sheet Purchase
+2024-11-25,100,0,NEFT-UP Jal Board-Water Pipe
+2024-11-28,0,75,EMI-HDFC Term Loan
+2024-11-29,70,0,NEFT-Sikar Pipes-Supply
+2024-11-30,65,0,NEFT-Barmer Industries-Sale
+2024-12-02,155,0,RTGS-MP Water-Pipe Supply
+2024-12-04,115,0,NEFT-Bihar Housing-Supply
+2024-12-08,0,200,NEFT-SAIL-Material Purchase
+2024-12-10,70,0,NEFT-Rajasthan Highway-Pipe
+2024-12-12,0,98,Salary Payment Dec 2024
+2024-12-15,90,0,NEFT-Local Agent-Sale
+2024-12-18,85,0,RTGS-Delhi Jal-Extension
+2024-12-22,0,70,NEFT-Transport-Logistics
+2024-12-25,80,0,NEFT-Haryana Municipal-Order
+2024-12-28,0,75,EMI-HDFC Term Loan
+2024-12-30,65,0,NEFT-Tonk Traders-Sale
+2024-12-31,70,0,NEFT-Udaipur Trading-Supply
+2025-01-02,170,0,RTGS-UP PWD-Road Project
+2025-01-04,125,0,NEFT-Gujarat Infra-Pipe Supply
+2025-01-08,0,215,NEFT-Tata Steel-Raw Material
+2025-01-10,80,0,NEFT-MP Housing-Pipe Order
+2025-01-12,0,103,Salary Payment Jan 2025
+2025-01-15,105,0,NEFT-Dealer Network-Sale
+2025-01-18,95,0,RTGS-Bihar State-Highway
+2025-01-22,0,85,NEFT-JSW-Sheet Purchase
+2025-01-25,90,0,NEFT-Rajasthan Jal-Water
+2025-01-28,0,75,EMI-HDFC Term Loan
+2025-01-30,65,0,NEFT-Chittorgarh Infra-Sale
+2025-01-31,75,0,NEFT-Pali Steel-Supply
+2025-02-02,175,0,RTGS-Delhi Construction-Pipe
+2025-02-04,130,0,NEFT-Haryana Water-Supply
+2025-02-08,0,220,NEFT-SAIL-Metal Purchase
+2025-02-10,85,0,NEFT-UP Infra-Pipe Order
+2025-02-12,0,106,Salary Payment Feb 2025
+2025-02-15,100,0,NEFT-Jaipur Agent-Sale
+2025-02-18,105,0,RTGS-NHAI Phase 4-Supply
+2025-02-22,0,95,NEFT-Transport-Freight
+2025-02-25,95,0,NEFT-Gujarat Municipal-Pipe
+2025-02-28,0,75,EMI-HDFC Term Loan
+2025-02-28,70,0,NEFT-Pali Industries-Supply
+2025-03-02,185,0,RTGS-MP PWD-Water Project
+2025-03-04,140,0,NEFT-Bihar Infra-Pipe Supply
+2025-03-08,0,230,NEFT-Tata Steel-Purchase
+2025-03-10,90,0,NEFT-Rajasthan Housing-Order
+2025-03-12,0,108,Salary Payment Mar 2025
+2025-03-15,115,0,NEFT-Dealer Jaipur-Sale
+2025-03-18,105,0,RTGS-NHAI Final-Supply
+2025-03-22,0,100,NEFT-JSW-Material Purchase
+2025-03-25,100,0,NEFT-Chhattisgarh Water-Pipe
+2025-03-28,0,75,EMI-HDFC Term Loan
+2025-03-30,65,0,NEFT-Barmer Trading-Supply
+2025-03-31,70,0,NEFT-Alwar Dealers-Sale
